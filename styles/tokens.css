@@ -1,0 +1,115 @@
+/* Cobalt design tokens — Hallmark app screen scale */
+:root {
+  /* Paper & ink (Cobalt, hue 250–262) */
+  --color-paper: oklch(100% 0 0);
+  --color-surface: oklch(100% 0 0 / 0.86); /* translucent panels so the world map shows through */
+  --color-paper-2: oklch(96.2% 0.008 252);
+  --color-paper-3: oklch(93% 0.011 252);
+  --color-ink: oklch(21% 0.028 262);
+  --color-ink-2: oklch(36% 0.022 260);
+  --color-muted: oklch(48% 0.018 258);
+  --color-rule: oklch(90% 0.009 252);
+  --color-rule-2: oklch(82% 0.012 252);
+
+  /* Graphite CLI / Packet Tracer surface */
+  --color-graphite: oklch(21% 0.024 262);
+  --color-graphite-2: oklch(26.5% 0.026 262);
+  --color-graphite-rule: oklch(33% 0.024 260);
+  --color-graphite-ink: oklch(93% 0.010 250);
+  --color-graphite-muted: oklch(72% 0.020 256);
+
+  /* Electric cobalt accent */
+  --color-accent: oklch(52% 0.19 258);
+  --color-accent-2: oklch(76% 0.13 254);
+  --color-accent-wash: oklch(95% 0.028 256);
+  --color-accent-ink: oklch(98.6% 0.005 250);
+  --color-accent-deep: oklch(43% 0.2 262);
+  --color-accent-edge: oklch(39% 0.16 260);
+  --color-focus: oklch(52% 0.19 258);
+
+  /* Semantic feedback states (restrained, accessible contrast) */
+  --color-pass: oklch(46% 0.14 152);
+  --color-pass-wash: oklch(95% 0.032 152);
+  --color-pass-rule: oklch(78% 0.08 152);
+  --color-fail: oklch(49% 0.18 24);
+  --color-fail-wash: oklch(95.5% 0.028 24);
+  --color-fail-rule: oklch(80% 0.09 24);
+  --color-warn: oklch(50% 0.13 72);
+  --color-warn-wash: oklch(96% 0.035 80);
+  --color-warn-rule: oklch(82% 0.08 76);
+
+  /* Keycap surfaces & shadows */
+  --color-key-face: oklch(99.4% 0.003 250);
+  --color-key-edge: oklch(80% 0.016 254);
+
+  /* Cisco Packet Tracer authentic device shading (hue 215–220) */
+  --pt-teal-highlight: oklch(88% 0.045 212);
+  --pt-teal-light: oklch(76% 0.075 214);
+  --pt-teal-mid: oklch(58% 0.092 216);
+  --pt-teal-dark: oklch(40% 0.082 218);
+  --pt-teal-deep: oklch(29% 0.062 220);
+  --pt-screen: oklch(92% 0.025 214);
+  --pt-arrow: oklch(98% 0.006 215);
+
+  /* Cisco Packet Tracer 3D device icon palette */
+  --pt-top: oklch(76% 0.068 214);
+  --pt-top-hi: oklch(86% 0.045 214);
+  --pt-side-hi: oklch(88% 0.032 214);
+  --pt-side-mid: oklch(61% 0.088 214);
+  --pt-side-deep: oklch(42% 0.086 218);
+  --pt-edge: oklch(34% 0.072 220);
+  --pt-screen: oklch(91% 0.025 214);
+  --pt-arrow: oklch(98.5% 0.004 214);
+  --pt-arrow-shadow: oklch(36% 0.075 220);
+  --shadow-card: 0 1px 2px oklch(21% 0.028 262 / 0.06);
+  --shadow-key: 0 3px 0 0 var(--color-key-edge), 0 6px 8px -4px oklch(21% 0.028 262 / 0.24), inset 0 1px 0 oklch(99.5% 0.002 250 / 0.9);
+  --shadow-key-accent: 0 3px 0 0 var(--color-accent-edge), 0 6px 8px -4px oklch(30% 0.12 260 / 0.42), inset 0 1px 0 oklch(99.5% 0.002 250 / 0.22);
+  --shadow-key-press: inset 0 1px 2px oklch(21% 0.028 262 / 0.14);
+
+  /* Typography */
+  --font-display: "Familjen Grotesk", system-ui, -apple-system, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* App screen fixed type scale (ratio ~1.16) */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.8125rem;   /* 13px */
+  --text-md: 0.875rem;    /* 14px */
+  --text-lg: 1rem;        /* 16px */
+  --text-xl: 1.125rem;    /* 18px */
+  --text-2xl: 1.375rem;   /* 22px */
+  --text-stat: 1.75rem;   /* 28px */
+  --tracking-display: -0.024em;
+
+  /* Spacing scale (4px base) */
+  --space-2xs: 0.1875rem; /* 3px */
+  --space-xs: 0.375rem;   /* 6px */
+  --space-sm: 0.5rem;     /* 8px */
+  --space-md: 0.75rem;    /* 12px */
+  --space-lg: 1rem;       /* 16px */
+  --space-xl: 1.5rem;     /* 24px */
+  --space-2xl: 2rem;      /* 32px */
+
+  /* Radii & borders */
+  --radius-sm: 4px;
+  --radius-input: 6px;
+  --radius-card: 8px;
+  --cut: 8px;
+  --cut-l: 14px;
+  --rule-hair: 1px;
+
+  /* Layout */
+  --container-max: 1360px;
+  --topbar-height: 48px;
+
+  /* Motion */
+  --dur-micro: 120ms;
+  --dur-short: 200ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-sticky-nav: 40;
+  --z-modal: 60;
+}

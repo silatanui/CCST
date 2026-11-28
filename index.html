@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CCST Networking (100-150) Revision Workbench</title>
+  <meta name="description" content="Revision workbench for Cisco Certified Support Technician (CCST) Networking (100-150): 98 questions across all 6 official domains, 50-minute timed exam simulation, device &amp; topology primer, and IPv4 subnetting drills.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles/tokens.css">
+  <link rel="stylesheet" href="./styles/base.css">
+  <link rel="stylesheet" href="./styles/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to workbench</a>
+
+  <div class="app-shell">
+
+    <div class="sidebar-scrim" id="sidebar-scrim" hidden></div>
+
+    <aside class="sidebar" id="app-sidebar" aria-label="Workbench navigation">
+      <div class="brand-mark">
+        <span class="brand-mark__code">100-150</span>
+        <span>CCST Workbench</span>
+      </div>
+
+      <nav class="side-nav" role="tablist" aria-orientation="vertical" aria-label="Study modes">
+        <div class="side-nav__group">
+          <div class="side-nav__title">Study</div>
+          <button type="button" class="nav-tab" role="tab" id="tab-ccst" aria-controls="view-ccst" aria-selected="true" data-view="ccst">
+            <svg class="nav-tab__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 7.5 12 12l9-4.5L12 3z"/><path d="M5 10.5v5.5c0 1.5 3.1 3 7 3s7-1.5 7-3v-5.5"/></svg>
+            <span class="nav-tab__label">CCST topics</span>
+            <span class="nav-tab__count" id="nav-count-ccst">98</span>
+          </button>
+          <button type="button" class="nav-tab" role="tab" id="tab-primer" aria-controls="view-primer" aria-selected="false" data-view="primer">
+            <svg class="nav-tab__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg>
+            <span class="nav-tab__label">Device primer</span>
+            <span class="nav-tab__count" id="nav-count-primer">4</span>
+          </button>
+          <button type="button" class="nav-tab" role="tab" id="tab-resources" aria-controls="view-resources" aria-selected="false" data-view="resources">
+            <svg class="nav-tab__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5v-15z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3"/></svg>
+            <span class="nav-tab__label">Resources</span>
+          </button>
+        </div>
+
+        <div class="side-nav__group">
+          <div class="side-nav__title">Practice</div>
+          <button type="button" class="nav-tab" role="tab" id="tab-exam" aria-controls="view-exam" aria-selected="false" data-view="exam">
+            <svg class="nav-tab__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 3h5"/></svg>
+            <span class="nav-tab__label">Exam sim</span>
+          </button>
+          <button type="button" class="nav-tab" role="tab" id="tab-subnet" aria-controls="view-subnet" aria-selected="false" data-view="subnet">
+            <svg class="nav-tab__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 7 20M17 4l-2 16M4 9h16M3.5 15h16"/></svg>
+            <span class="nav-tab__label">Subnetting lab</span>
+          </button>
+        </div>
+      </nav>
+
+      <section class="side-progress" aria-label="Your progress" aria-live="polite">
+        <div class="side-progress__row">
+          <span class="side-progress__label">Mastered</span>
+          <span class="side-progress__value" id="side-mastered">0/98</span>
+        </div>
+        <div class="meter" id="side-meter" role="img" aria-label="0 correct, 0 missed">
+          <span class="meter__ok" id="side-meter-ok" style="width:0%"></span>
+          <span class="meter__bad" id="side-meter-bad" style="width:0%"></span>
+        </div>
+        <dl class="side-progress__stats">
+          <div><dt>Accuracy</dt><dd id="topbar-accuracy">0%</dd></div>
+          <div><dt>Missed</dt><dd id="side-missed">0</dd></div>
+          <div><dt>Subnet best</dt><dd id="side-subnet-best">0</dd></div>
+        </dl>
+      </section>
+    </aside>
+
+    <div class="app-content">
+      <header class="app-topbar">
+        <button type="button" class="menu-btn" id="sidebar-toggle" aria-controls="app-sidebar" aria-expanded="false" aria-label="Open navigation">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <span class="crumbs__root">CCST 100-150</span>
+          <span class="crumbs__sep" aria-hidden="true">/</span>
+          <span class="crumbs__current" id="crumb-current">CCST topics</span>
+        </nav>
+
+        <div class="topbar-actions">
+          <span class="topbar-stat">Accuracy <strong id="nav-accuracy">0%</strong></span>
+          <button type="button" class="key key--quiet" id="btn-nav-missed">Drill missed (<span id="nav-missed-count">0</span>)</button>
+          <button type="button" class="key key--primary" id="btn-nav-quick">Quick quiz</button>
+        </div>
+      </header>
+
+      <main class="app-main" id="main-content" tabindex="-1">
+        <noscript>
+          <div class="cut empty-state">
+            <h1 class="empty-state__title">JavaScript is required for interactive drills</h1>
+            <p class="empty-state__desc">Enable JavaScript in your browser to run CCST 100-150 topic quizzes, the 50-minute timed exam simulator, the device &amp; topology primer, and IPv4 subnetting drills.</p>
+          </div>
+        </noscript>
+
+        <!-- VIEW: CCST NETWORKING (100-150) REVISION -->
+        <section id="view-ccst" class="view-panel" role="tabpanel" aria-labelledby="tab-ccst">
+          <div class="view-header">
+            <div>
+              <h1 class="view-header__title">CCST Networking (100-150) revision</h1>
+              <p class="view-header__desc">Practice across all 6 official Cisco Certified Support Technician (CCST) Networking exam domains (objectives 1.1–6.3). Results and explanations appear after you finish each quiz.</p>
+            </div>
+            <div class="view-header__actions" id="ccst-header-actions"></div>
+          </div>
+
+          <div id="ccst-root"></div>
+        </section>
+
+        <!-- VIEW: DEVICE & TOPOLOGY PRIMER -->
+        <section id="view-primer" class="view-panel" role="tabpanel" aria-labelledby="tab-primer" hidden>
+          <div class="view-header">
+            <div>
+              <h1 class="view-header__title">Device &amp; topology primer</h1>
+              <p class="view-header__desc">Learn what network hardware looks like, how cables connect them, and how to read a topology diagram before tackling exam questions.</p>
+            </div>
+            <div class="view-header__actions" id="primer-header-actions"></div>
+          </div>
+
+          <div id="primer-root"></div>
+        </section>
+
+        <!-- VIEW: TIMED EXAM SIMULATION -->
+        <section id="view-exam" class="view-panel" role="tabpanel" aria-labelledby="tab-exam" hidden>
+          <div class="view-header">
+            <div>
+              <h1 class="view-header__title">CCST 100-150 timed exam simulation</h1>
+              <p class="view-header__desc">Timed Cisco CCST Networking (100-150) simulation balanced across all 6 official domains. Answers and explanations stay hidden until you submit.</p>
+            </div>
+            <div class="view-header__actions" id="exam-header-actions"></div>
+          </div>
+
+          <div id="exam-container"></div>
+        </section>
+
+        <!-- VIEW: INFINITE IPv4 SUBNETTING SPEED LAB -->
+        <section id="view-subnet" class="view-panel" role="tabpanel" aria-labelledby="tab-subnet" hidden>
+          <div class="view-header">
+            <div>
+              <h1 class="view-header__title">IPv4 subnetting speed lab</h1>
+              <p class="view-header__desc">Infinite IPv4 subnetting drills. Practice CIDR masks, network IDs, broadcast addresses, usable host ranges, and magic-number breakdowns.</p>
+            </div>
+            <div class="view-header__actions">
+              <div class="tray" role="group" aria-label="Subnetting difficulty" id="subnet-level-tray">
+                <button type="button" class="tray__btn" data-subnet-level="basic" aria-pressed="true">Basic (/24–/30)</button>
+                <button type="button" class="tray__btn" data-subnet-level="intermediate" aria-pressed="false">Intermediate (/16–/23)</button>
+                <button type="button" class="tray__btn" data-subnet-level="advanced" aria-pressed="false">Advanced (Wildcard)</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="cut subnet-stage" id="subnet-stage"></div>
+        </section>
+
+        <!-- VIEW: STUDY RESOURCES -->
+        <section id="view-resources" class="view-panel" role="tabpanel" aria-labelledby="tab-resources" hidden>
+          <div class="view-header">
+            <div>
+              <h1 class="view-header__title">CCST Networking (100-150) resources</h1>
+              <p class="view-header__desc">Official Cisco exam topics, free networking courses, packet capture tools, and companion labs for CCST 100-150.</p>
+            </div>
+            <div class="view-header__actions">
+              <button type="button" class="key key--danger" id="btn-reset-progress">Reset progress</button>
+            </div>
+          </div>
+
+          <div class="cut section-block">
+            <h2 class="section-block__title">Suggested CCST study workflow</h2>
+            <table class="ledger-table">
+              <thead>
+                <tr>
+                  <th scope="col">Step</th>
+                  <th scope="col">Focus</th>
+                  <th scope="col">Action in this workbench</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Step"><span class="domain-name">1. Hardware &amp; cabling</span></td>
+                  <td data-label="Focus">Devices, connectors &amp; topologies</td>
+                  <td data-label="Action">Complete all 4 modules in the Device primer</td>
+                </tr>
+                <tr>
+                  <td data-label="Step"><span class="domain-name">2. Domain mastery</span></td>
+                  <td data-label="Focus">Official objectives 1.1–6.3</td>
+                  <td data-label="Action">Work through all 6 domain quizzes in CCST topics</td>
+                </tr>
+                <tr>
+                  <td data-label="Step"><span class="domain-name">3. Addressing fluency</span></td>
+                  <td data-label="Focus">IPv4 masks, ranges &amp; CIDR</td>
+                  <td data-label="Action">Hit a 10-question streak in the Subnetting lab (Basic)</td>
+                </tr>
+                <tr>
+                  <td data-label="Step"><span class="domain-name">4. Timed pacing</span></td>
+                  <td data-label="Focus">50-minute exam endurance</td>
+                  <td data-label="Action">Pass the 45-question Timed Exam Sim and clear the Missed queue</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="resources-grid" id="resources-grid"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script type="module" src="./scripts/app.js"></script>
+</body>
+</html>
