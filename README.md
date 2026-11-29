@@ -35,7 +35,7 @@
 
 ## About <a name="about"></a>
 
-**CCST Networking (100-150) Revision Workbench** is a lightweight, offline-friendly study application built with plain HTML, CSS, and native JavaScript ES modules. There are no frameworks to install and no build step to run — serve the folder over HTTP and open it in any modern browser.
+**CCST Networking (100-150) Revision Workbench** is a lightweight, offline-friendly study application built with plain HTML, CSS, and native JavaScript ES modules. There are no frameworks to install and no build step to run. Serve the folder over HTTP and open it in any modern browser.
 
 All progress (mastered questions, missed queue, last exam score, primer checks, and subnetting streaks) is persisted locally in `localStorage`.
 
@@ -144,23 +144,23 @@ Because there is no build step, the repository deploys directly to any static ho
 
 ## Built Using <a name="built_using"></a>
 
-- **HTML5 & Semantic ARIA** — Accessible tabbed workbench layout
-- **CSS3 (OKLCH Design Tokens)** — Flat, high-contrast engineering ledger UI
-- **Vanilla JavaScript (ES Modules)** — Zero runtime dependencies
-- **Wikimedia Commons** — Creative Commons & Public Domain device photography and diagrams (attributed inline)
+- **HTML5 & Semantic ARIA**: Accessible tabbed workbench layout
+- **CSS3 (OKLCH Design Tokens)**: Flat, high-contrast engineering ledger UI
+- **Vanilla JavaScript (ES Modules)**: Zero runtime dependencies
+- **Wikimedia Commons**: Creative Commons & Public Domain device photography and diagrams (attributed inline)
 
 ## Companion Repository <a name="companion"></a>
 
 Ready to move from entry-level CCST to associate-level CCNA? Check out the companion repository:
 
-- **[CCNA 200-301 Exam Workbench](https://github.com/silatanui/CCNA)** — 120 questions across all 6 CCNA domains, 20 interactive Packet Tracer CLI labs, timed exam simulations, and CLI flashcards.
+- **[CCNA 200-301 Exam Workbench](https://github.com/silatanui/CCNA)**: 120 questions across all 6 CCNA domains, 20 interactive Packet Tracer CLI labs, timed exam simulations, and CLI flashcards.
 
 ## Authors <a name="authors"></a>
 
-- [@silatanui](https://github.com/silatanui) — Project creator and maintainer
+- [@silatanui](https://github.com/silatanui) - Project creator and maintainer
 
 ## Acknowledgements <a name="acknowledgements"></a>
 
-- [Cisco CCST Networking (100-150) Exam Topics](https://learningnetwork.cisco.com/s/ccst-networking-exam-topics) — Official blueprint structure
-- [Wikimedia Commons](https://commons.wikimedia.org/) — Open-licensed networking hardware photos and topology diagrams
-- [The Documentation Compendium](https://github.com/race2infinity/The-Documentation-Compendium) — README structure and documentation guidelines
+- [Cisco CCST Networking (100-150) Exam Topics](https://learningnetwork.cisco.com/s/ccst-networking-exam-topics) - Official blueprint structure
+- [Wikimedia Commons](https://commons.wikimedia.org/) - Open-licensed networking hardware photos and topology diagrams
+- [The Documentation Compendium](https://github.com/race2infinity/The-Documentation-Compendium) - README structure and documentation guidelines
